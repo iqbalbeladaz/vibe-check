@@ -1,0 +1,1 @@
+My codebase has two Solana addresses that differ by one letter, a script called verify_address.mjs to settle it, and nobody has dared fund either one since 24 November.
