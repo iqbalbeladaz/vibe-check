@@ -19,3 +19,7 @@ if (back !== ENTRY) throw new Error("entry.txt does not match the entry text");
 if (ENTRY.length < 1 || ENTRY.length > 199 || ENTRY.trim().length === 0) {
   throw new Error(`entry length ${ENTRY.length} is outside the 1-199 gate`);
 }
+const bytes = Buffer.byteLength(ENTRY, "utf8");
+if (bytes !== ENTRY.length) {
+  throw new Error(`entry is ${bytes} UTF-8 bytes for ${ENTRY.length} characters`);
+}

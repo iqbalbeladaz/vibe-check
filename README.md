@@ -46,6 +46,15 @@ no network, no clock.
 node main.ts   # writes /output/entry.txt (Node 22, stdlib only, no network)
 ```
 
+## Verification
+
+Two consecutive runs produce byte-identical output. The entry is
+168 bytes with no trailing newline, SHA-256
+`40f3fc243b3d729683f2152b3ac45be2ea714e7deaaf97f77373ce9a59231f74`,
+and `main.ts` reads the file back and fails loudly if the bytes or
+the 1–199 character gate do not hold — so a green run is itself the
+check that the submitted line is exactly the line above.
+
 ## Candidates
 
 22 candidate lines were written and scored against the judge's five
